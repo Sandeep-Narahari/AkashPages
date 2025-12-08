@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Akash Pages — $2 Static Deployments</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body { 
+      font-family: "Inter", sans-serif; 
+      background: #0B0B0D; 
+      color: #F5F5F7;
+    }
+
+    .mono { font-family: "JetBrains Mono", monospace; }
+
+    .accent { color: #4F46E5; }
+    .btn-primary {
+      background: #4F46E5;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+    .btn-primary:hover {
+      background: #6366F1;
+    }
+    .btn-outline {
+      border: 1px solid #4F46E5;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+    .btn-outline:hover {
+      background: #4F46E5;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav class="flex items-center justify-between px-10 py-6 border-b border-[#1F1F22] bg-[#0B0B0D]/80 backdrop-blur-md">
+  <h1 class="text-2xl font-bold">Akash Pages</h1>
+  <div class="flex gap-8 text-[#A1A1AA]">
+    <a href="#features">Features</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#">Docs</a>
+  </div>
+  <a href="upload.html" class="btn-primary">Dashboard</a>
+</nav>
+
+<!-- HERO -->
+<section class="text-center py-28 px-4">
+  <h1 class="text-5xl md:text-6xl font-black leading-tight">
+    Deploy Static Sites for 
+    <span class="text-red-500">$2</span>
+    <br />
+    on <span class="accent font-black">Akash</span>
+  </h1>
+
+  <p class="text-[#A1A1AA] mt-6 text-lg md:text-xl max-w-2xl mx-auto">
+    No servers. No YAML. No DevOps.  
+    Upload your website folder — we build, dockerize, and deploy it globally on Akash.
+  </p>
+
+  <div class="flex justify-center mt-10 gap-6">
+    <a href="upload.html" class="btn-primary">Upload Website</a>
+    <a href="#" class="btn-outline">View Docs</a>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features" class="px-10 py-24">
+  <h2 class="text-3xl font-bold text-center mb-14">Built for Developers</h2>
+
+  <div class="grid md:grid-cols-3 gap-10">
+
+    <div class="bg-[#141417] border border-[#1F1F22] p-8 rounded-xl">
+      <h3 class="text-xl font-semibold mb-3">🗂 Zero Config</h3>
+      <p class="text-[#A1A1AA]">Upload your folder — we detect and deploy automatically.</p>
+    </div>
+
+    <div class="bg-[#141417] border border-[#1F1F22] p-8 rounded-xl">
+      <h3 class="text-xl font-semibold mb-3">🐳 Auto Dockerization</h3>
+      <p class="text-[#A1A1AA]">We generate Dockerfiles, build containers, and publish them for you.</p>
+    </div>
+
+    <div class="bg-[#141417] border border-[#1F1F22] p-8 rounded-xl">
+      <h3 class="text-xl font-semibold mb-3">🌐 Decentralized Hosting</h3>
+      <p class="text-[#A1A1AA]">Hosted globally on Akash Network with no single point of failure.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CODE BLOCK -->
+<section class="py-20">
+  <div class="max-w-3xl mx-auto bg-[#141417] border border-[#1F1F22] p-8 rounded-xl">
+    <p class="mono text-[#4F46E5] text-lg"># Just upload your folder</p>
+    <p class="mono text-[#4F46E5] text-lg"># We build → dockerize → deploy</p>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="px-10 py-24">
+  <h2 class="text-3xl font-bold text-center mb-14">Simple Pricing</h2>
+
+  <div class="grid md:grid-cols-3 gap-10">
+
+    <div class="bg-[#141417] border border-[#1F1F22] p-8 rounded-xl">
+      <h3 class="text-2xl font-bold mb-4">Pay Per Site</h3>
+      <p class="text-[#A1A1AA] mb-6">
+        <span class="text-4xl font-black text-red-500">$2</span>  
+        Per month.
+      </p>
+      <button class="btn-primary w-full">Deploy a Site</button>
+    </div>
+
+    <div class="bg-[#141417] border border-[#1F1F22] p-8 rounded-xl opacity-40">
+      <h3 class="text-2xl font-semibold mb-4">Team Plan</h3>
+      <p class="text-[#A1A1AA]">Coming soon.</p>
+    </div>
+
+    <div class="bg-[#141417] border border-[#1F1F22] p-8 rounded-xl opacity-40">
+      <h3 class="text-2xl font-semibold mb-4">Enterprise</h3>
+      <p class="text-[#A1A1AA]">Custom deployment pipelines.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center py-12 text-[#A1A1AA] border-t border-[#1F1F22]">
+  © 2025 Akash Pages — Built for developers.
+</footer>
+
+</body>
+</html>

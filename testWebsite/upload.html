@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Upload – Akash Pages</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#0A0A0F] text-white py-20">
+
+<h1 class="text-4xl font-bold text-center mb-10">Upload Your Website</h1>
+
+<div class="max-w-xl mx-auto bg-[#111119] border border-[#2D2D3A] p-10 rounded-xl text-center">
+
+  <form action="/api/upload" method="POST" enctype="multipart/form-data">
+    <label class="block border-2 border-dashed border-[#6C5CE7] rounded-xl p-12 cursor-pointer">
+      <span class="text-[#B2B2C7]">Drag & drop your ZIP here or click to upload</span>
+      <input type="file" name="file" class="hidden" />
+    </label>
+
+    <button class="btn-primary w-full mt-6">Start Deployment</button>
+  </form>
+
+</div>
+
+</body>
+</html>
